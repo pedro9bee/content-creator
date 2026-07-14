@@ -1,0 +1,24 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Pipeline: whisper.cpp checkout/binaries/models, and generated run artifacts.
+whisper.cpp
+work
+output
+public/pipeline
+tmp
+tmp.json
+
+# Source footage and anything derived from it - never meant to be public,
+# this is a tool/pipeline repo, not a content repo.
+raw
+
+# Local, per-developer Claude Code settings (not shared/repo-level config).
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
